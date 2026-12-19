@@ -230,3 +230,11 @@ footer.site-footer .wrap { display: flex; justify-content: space-between; gap: 1
 .t-points li { margin: 4px 0; }
 .tags.expertise { gap: 8px; }
 .tags.expertise .tag { font-size: 15px; padding: 6px 14px; }
+
+/* ---------- Profile links ---------- */
+.profiles { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 18px; font-size: 16px; font-weight: 600; }
+.profiles a { color: var(--accent); }
+footer.site-footer .wrap { flex-wrap: wrap; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
+.footer-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
+.footer-links a:hover { color: var(--accent); }
