@@ -250,3 +250,5 @@ footer.site-footer .wrap { flex-wrap: wrap; }
 @media (max-width: 760px) {
   .news li { grid-template-columns: 1fr; gap: 2px; }
 }
+.news-year { font-size: 22px; margin: 34px 0 6px; color: var(--accent); }
+.news-year:first-child { margin-top: 0; }
