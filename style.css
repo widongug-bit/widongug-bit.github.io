@@ -214,7 +214,7 @@ footer.site-footer .wrap { display: flex; justify-content: space-between; gap: 1
   .program-head h3 { font-size: 22px; }
   .site-nav .wrap { height: auto; flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 12px; padding-bottom: 10px; }
   .brand { font-size: 18px; white-space: nowrap; }
-  .nav-links { gap: 18px; font-size: 15.5px; width: 100%; overflow-x: auto; white-space: nowrap; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .nav-links { gap: 4px 11px; font-size: 15px; width: 100%; flex-wrap: wrap; white-space: nowrap; }
   .nav-links::-webkit-scrollbar { display: none; }
   .nav-links a { padding: 6px 0; }
   .page-head h1 { line-height: 1.15; }
