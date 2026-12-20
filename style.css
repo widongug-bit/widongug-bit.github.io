@@ -238,3 +238,15 @@ footer.site-footer .wrap { flex-wrap: wrap; }
 .footer-links { display: flex; flex-wrap: wrap; gap: 6px 18px; }
 .footer-links a { color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .footer-links a:hover { color: var(--accent); }
+
+/* ---------- Experience summary & News ---------- */
+.t-summary { margin: 6px 0 0; font-size: 16.5px; line-height: 1.6; color: var(--text); max-width: 68ch; }
+.news { list-style: none; margin: 0; padding: 0; }
+.news li { display: grid; grid-template-columns: 120px 1fr; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); font-size: 17px; line-height: 1.55; }
+.news li:last-child { border-bottom: 1px solid var(--line); }
+.news-date { font-size: 15px; font-weight: 600; color: var(--muted); letter-spacing: .02em; padding-top: 2px; }
+.news-text a { color: var(--accent); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.news-text a:hover { text-decoration: underline; }
+@media (max-width: 760px) {
+  .news li { grid-template-columns: 1fr; gap: 2px; }
+}
