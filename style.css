@@ -257,3 +257,4 @@ footer.site-footer .wrap { flex-wrap: wrap; }
 .pub-fig { margin: 14px 0 4px; max-width: 760px; }
 .pub-fig img { display: block; width: 100%; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 10px; box-sizing: border-box; }
 .pub-fig figcaption { margin-top: 6px; font-size: 13.5px; color: var(--muted); }
+.pub-fig.tall { max-width: 520px; }
